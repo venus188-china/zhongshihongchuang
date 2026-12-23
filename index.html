@@ -207,7 +207,7 @@ ul{list-style:none}
 
 /* ============ Cases ============ */
 .cases{background:var(--cream)}
-.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.case-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .case-card{background:#fff;border-radius:8px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:all .35s ease}
 .case-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:transparent}
 .case-head{padding:24px 26px 0}
@@ -215,6 +215,9 @@ ul{list-style:none}
 .case-head h3{font-family:var(--serif);color:var(--ink);font-size:19px;font-weight:700;line-height:1.5;letter-spacing:.03em}
 .case-head .case-result{margin-top:12px;font-family:var(--serif);font-weight:900;color:var(--ink);font-size:clamp(22px,2vw,28px);line-height:1.2}
 .case-head .case-result em{font-style:normal;color:var(--gold)}
+.case-head h3 .hl{font-style:normal;color:var(--gold)}
+.ci-txt .hl{color:var(--gold);font-weight:700}
+.chip .hl{color:#8A6A2F;font-weight:700}
 .case-head .case-result small{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);font-weight:400;margin-top:4px}
 .case-body{padding:20px 26px 26px;flex:1;display:flex;flex-direction:column;gap:14px}
 .case-item{display:flex;gap:12px;align-items:flex-start}
@@ -255,7 +258,6 @@ section[id]{scroll-margin-top:76px}
 @media (max-width:1080px){
   .team-grid{grid-template-columns:repeat(3,1fr)}
   .biz-grid{grid-template-columns:repeat(2,1fr)}
-  .case-grid{grid-template-columns:repeat(2,1fr)}
   .xw-values{grid-template-columns:repeat(3,1fr)}
   .adv-grid{grid-template-columns:repeat(2,1fr)}
   .about-grid{grid-template-columns:1fr;gap:56px}
@@ -743,6 +745,21 @@ section[id]{scroll-margin-top:76px}
         </div>
         <div class="case-foot">
           <span class="chip gold">品牌溯源 · 直播</span><span class="chip">《看见》栏目</span><span class="chip">品效合一</span>
+        </div>
+      </div>
+      <div class="case-card reveal">
+        <div class="case-head">
+          <span class="case-tag">CASE 04 · 权威背书</span>
+          <h3>汇仁药业 × 总台<span class="hl">品牌强国工程</span></h3>
+          <div class="case-result"><span class="hl">品牌强国工程</span>战略合作<small>助力汇仁药业加入中央广播电视总台“<span class="hl">品牌强国工程</span>”，共启民族医药品牌发展新篇</small></div>
+        </div>
+        <div class="case-body">
+          <div class="case-item"><span class="ci-no">01</span><div class="ci-txt"><b>国家级权威背书</b><span>2026年12月，总台与汇仁药业“<span class="hl">品牌强国工程</span>”战略合作签约活动在江西南昌举行，依托国家级媒体公信力为民族医药品牌注入权威势能</span></div></div>
+          <div class="case-item"><span class="ci-no">02</span><div class="ci-txt"><b>全域融媒体传播</b><span>统筹总台“大屏+小屏、线上+线下、广告+版权、国内+国际”全域资源，覆盖十几个核心频道，讲好中医药传承创新故事</span></div></div>
+          <div class="case-item"><span class="ci-no">03</span><div class="ci-txt"><b>品牌信任跃升</b><span>依托2027年“<span class="hl">品牌强国工程</span>”合作，推动品牌从“被看见”到“被信任”“被推荐”的跃升，强化中医药国民品牌心智占位</span></div></div>
+        </div>
+        <div class="case-foot">
+          <span class="chip gold"><span class="hl">品牌强国工程</span>战略合作</span><span class="chip">总台全域传播矩阵</span><span class="chip">民族医药品牌</span>
         </div>
       </div>
     </div>
